@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechSpark | Learn Web Development & AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+
+</head>
+
+<body>
+
+    <!-- Background Effects -->
+    <div class="bg-gradient"></div>
+    <div class="glow-orb-1"></div>
+    <div class="glow-orb-2"></div>
+
+    <!-- ===== NAVBAR (Fixed) ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                <div class="logo-icon"><i class="fas fa-graduation-cap"></i></div>
+                TechSpark<span>.</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#why">Why Us</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#formSection">Subscribe</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="btn-outline-nav" id="brochureBtn">
+                    <i class="fas fa-file-pdf"></i> Brochure
+                </button>
+                <button class="btn-primary-nav" id="navCtaBtn">
+                    <i class="fas fa-arrow-right"></i> Invest Now
+                </button>
+                <button class="nav-toggle" id="navToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== TOAST CONTAINER ===== -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- ===== BACK TO TOP ===== -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ====== MAIN ====== -->
+    <div class="container">
+
+        <!-- ===== HERO ===== -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="dot"></span>
+                    New Tutorials Every Week
+                </div>
+                <h1>
+                    Master <span class="highlight">Modern</span><br>
+                    Web Development.
+                </h1>
+                <p>
+                    Learn HTML, CSS, JavaScript, React, Node.js and AI with practical,
+                    beginner-friendly tutorials and real-world projects designed to build
+                    your skills and portfolio.
+                </p>
+
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number counter" data-target="120" data-suffix="+">0</span>
+                        <span class="stat-label">Articles</span>
+                    </div>
+
+                    <div class="stat">
+                        <span class="stat-number counter" data-target="50" data-suffix="k+">0</span>
+                        <span class="stat-label">Readers</span>
+                    </div>
+
+                    <div class="stat">
+                        <span class="stat-number counter" data-target="15" data-suffix="+">0</span>
+                        <span class="stat-label">Topics</span>
+                    </div>
+                </div>
+
+                <div class="cta-group">
+                    <button class="btn-primary" id="heroCtaBtn">
+                        <i class="fas fa-arrow-right"></i>
+                        Start Learning
+                    </button>
+
+                    <button class="btn-secondary" id="heroOutlineBtn">
+                        <i class="fas fa-book-open"></i>
+                        Explore Tutorials
+                    </button>
+                </div>
+            </div>
+
+            <!-- ===== HERO IMAGE ===== -->
+            <div class="hero-visual">
+                <div class="hero-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800&q=80"
+                        alt="Web Developer Working on Laptop" loading="lazy" />
+                    <div class="floating-badge">
+                        <div class="icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+
+                        <div class="text">
+                            <strong>Latest Series</strong>
+                            HTML • CSS • JavaScript
+                        </div>
+                    </div>
+                    <div class="hero-image-overlay">
+                        <div class="hero-image-overlay">
+                            <span class="tag">
+                                <i class="fas fa-code"></i>
+                                Featured Tutorials
+                            </span>
+
+                            <h3>Full Stack Web Development</h3>
+
+                            <p>
+                                HTML • CSS • JavaScript • React
+                            </p>
+                        </div>
+                    </div>
+                </div>
+        </section>
+
+        <!-- ===== TRUST BAR ===== -->
+        <div class="trust-bar">
+
+            <span class="trust-item"><i class="fas fa-code"></i> HTML5</span>
+            <span class="trust-item"><i class="fab fa-css3-alt"></i> CSS3</span>
+            <span class="trust-item"><i class="fab fa-js"></i> JavaScript</span>
+            <span class="trust-item"><i class="fas fa-mobile-alt"></i> Responsive</span>
+            <span class="trust-item"><i class="fas fa-bolt"></i> Fast Loading</span>
+            <span class="trust-item"><i class="fas fa-book"></i> Weekly Articles</span>
+        </div>
+
+        <!-- ===== FEATURES ===== -->
+        <section id="features">
+            <div class="section-title fade-in">
+                <h2>
+                    Why <span>Learn With Us</span>
+                </h2>
+
+                <p>
+                    Practical tutorials, real-world projects and modern technologies
+                    to help you become a confident developer.
+                </p>
+            </div>
+
+            <div class="features-grid fade-in">
+                <div class="feature-card">
+                    <div class="icon"><i class="fas fa-code"></i></div>
+                    <h4>Web Development</h4>
+                    <p>Complete beginner to advanced tutorials.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon"><i class="fas fa-laptop-code"></i></div>
+                    <h4>JavaScript</h4>
+                    <p>Interactive coding guides.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon"><i class="fas fa-robot"></i></div>
+                    <h4>Artificial Intelligence</h4>
+                    <p>Latest AI tools and workflows.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon"><i class="fas fa-database"></i></div>
+                    <h4>Backend</h4>
+                    <p>Node.js, Express and APIs.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon"><i class="fas fa-chart-line"></i></div>
+                    <h4>Career Tips</h4>
+                    <p>Freelancing and interview preparation.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon"><i class="fas fa-lightbulb"></i></div>
+                    <h4>Projects</h4>
+                    <p>Build portfolio-ready applications.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== WHY READERS LOVE ===== -->
+        <section class="why-section fade-in" id="why">
+            <div class="section-title">
+                <h2>Why <span>Readers Love TechSpark</span></h2>
+
+            </div>
+
+            <div class="why-grid">
+
+                <div class="why-item">
+                    <div class="num">01</div>
+                    <div>
+                        <h4><i class="fas fa-code"></i> Practical Tutorials</h4>
+                        <p>
+                            Step-by-step guides with real-world examples that you can
+                            build alongside and understand easily.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="why-item">
+                    <div class="num">02</div>
+                    <div>
+                        <h4><i class="fas fa-rocket"></i> Latest Technologies</h4>
+                        <p>
+                            Stay updated with JavaScript, AI, Web Development,
+                            backend tools and modern development trends.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="why-item">
+                    <div class="num">03</div>
+                    <div>
+                        <h4><i class="fas fa-user-graduate"></i> Beginner Friendly</h4>
+                        <p>
+                            Simple explanations without unnecessary jargon,
+                            making learning enjoyable for everyone.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="why-item">
+                    <div class="num">04</div>
+                    <div>
+                        <h4><i class="fas fa-laptop-code"></i> Portfolio Projects</h4>
+                        <p>
+                            Build practical projects that strengthen your portfolio
+                            and improve your development skills.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===== TESTIMONIALS ===== -->
+        <section id="testimonials">
+            <div class="section-title fade-in">
+                <h2>What Our <span>Readers Say</span></h2>
+                <p>Thousands of developers trust our tutorials to learn new skills.</p>
+            </div>
+
+            <div class="testimonials fade-in">
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+
+                    <blockquote>
+                        "The JavaScript tutorials are incredibly practical. I finally understood concepts that confused
+                        me for weeks."
+                    </blockquote>
+
+                    <div class="author">
+                        <div class="avatar">AK</div>
+                        <div>
+                            <div class="name">Ali Khan</div>
+                            <div class="role">Frontend Developer</div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+
+                    <blockquote>
+                        "Every article is short, practical and straight to the point. Perfect for busy developers."
+                    </blockquote>
+
+                    <div class="author">
+                        <div class="avatar">SM</div>
+                        <div>
+                            <div class="name">Sarah Miller</div>
+                            <div class="role">UI Developer</div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+
+                    <blockquote>
+                        "The AI and Web Development guides helped me build my first portfolio project."
+                    </blockquote>
+
+                    <div class="author">
+                        <div class="avatar">JR</div>
+                        <div>
+                            <div class="name">James Robert</div>
+                            <div class="role">Computer Science Student</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+
+        <!-- ===== FAQ ===== -->
+        <section id="faq">
+            <div class="section-title fade-in">
+                <h2>Frequently <span>Asked Questions</span></h2>
+                <p>Answers to the questions our readers ask most often.</p>
+            </div>
+
+            <div class="faq-container fade-in">
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Are the tutorials free?
+                        <i class="fas fa-plus"></i>
+                    </button>
+
+                    <div class="faq-answer">
+                        <p>
+                            Yes. Most tutorials are completely free to read and are regularly updated with the latest
+                            information.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        How often are new articles published?
+                        <i class="fas fa-plus"></i>
+                    </button>
+
+                    <div class="faq-answer">
+                        <p>
+                            New tutorials and featured articles are published every week covering web development, AI
+                            and programming.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Are these tutorials beginner friendly?
+                        <i class="fas fa-plus"></i>
+                    </button>
+
+                    <div class="faq-answer">
+                        <p>
+                            Absolutely. Every guide starts with the fundamentals before moving towards practical
+                            implementation.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Can I bookmark articles for later?
+                        <i class="fas fa-plus"></i>
+                    </button>
+
+                    <div class="faq-answer">
+                        <p>
+                            Yes. You can save articles in your browser bookmarks and revisit them anytime.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+
+        <!-- ===== FORM SECTION ===== -->
+        <section class="form-section fade-in" id="formSection">
+            <div class="form-grid">
+                <div class="form-text">
+                    <h2>Subscribe <span>Now</span></h2>
+                    <p>
+                        Stay updated with our latest tutorials, AI guides and programming articles.
+                    </p>
+                    <div class="trust-tags">
+                        <span><i class="fas fa-check-circle"></i> Free Updates</span>
+                        <span><i class="fas fa-envelope"></i> Weekly Newsletter</span>
+                        <span><i class="fas fa-lock"></i> No Spam</span>
+                        <span><i class="fas fa-book"></i> Exclusive Articles</span>
+                    </div>
+                </div>
+                <form class="form-fields" id="subscribeForm">
+                    <input type="text" placeholder="Full Name" id="nameInput" required />
+                    <input type="email" placeholder="Email Address" id="emailInput" required />
+                    <input type="tel" placeholder="Phone Number" id="phoneInput" required maxlength="15" />
+                    <input type="text" placeholder="City" id="cityInput" required>
+
+                    <textarea id="messageInput" rows="5" placeholder="Tell us what you'd like to learn..."></textarea>
+                    <button type="submit" class="btn-primary" id="formSubmitBtn">
+                        <i class="fas fa-paper-plane"></i>
+                        Subscribe Free
+                    </button>
+                    <div class="form-disclaimer">
+                        We respect your privacy. Unsubscribe anytime with one click.
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- ===== CTA REPEAT ===== -->
+        <div class="cta-repeat fade-in">
+            <button class="btn-primary btn-primary-lg" id="ctaRepeatBtn">
+                <i class="fas fa-book-open"></i>
+                Explore Featured Articles
+            </button>
+
+            <p>
+                Fresh tutorials published every week • HTML • CSS • JavaScript • AI
+            </p>
+        </div>
+
+        <!-- ===== FOOTER ===== -->
+        <footer class="footer">
+            <span>
+                © 2026 TechSpark. All rights reserved.
+            </span>
+            <div class="footer-links">
+                <a href="#"><i class="fas fa-book"></i> Articles</a>
+                <a href="#"><i class="fas fa-user-shield"></i> Privacy Policy</a>
+                <a href="#"><i class="fas fa-envelope"></i> Contact</a>
+                <a href="#"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+        </footer>
+
+    </div>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
